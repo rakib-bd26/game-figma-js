@@ -6,10 +6,7 @@
     box-sizing: border-box;
 }
 
-body {
-    width: 100%;
-    min-height: 100%;
-}
+
 
 body {
     width: 100%;
@@ -55,7 +52,7 @@ body {
 .container h1 {
     font-size: 28px;
     font-weight: 700;
-    color: white;
+    color: teal;
     margin-bottom: 15px;
     padding-top: 50px;
 }
@@ -68,24 +65,16 @@ body {
 .game-input {
     width: 340px;
     height: 52px;
-
     max-width: 100%;
-
     border: 2px solid #eeeeee;
     border-radius: 50px;
-
     padding: 0 20px;
-
-    outline: none;
-
+    outine: none;
     font-family: 'Poppins', sans-serif;
     font-size: 13px;
     font-weight: 500;
-
     color: #111111;
-
     margin-bottom: 14px;
-
     transition: 0.3s;
 }
 
@@ -104,19 +93,14 @@ body {
 .game-button {
     width: 142px;
     height: 32px;
-
     background: #713fd0;
     color: #ffffff;
-
     border: none;
     border-radius: 50px;
-
     font-family: 'Poppins', sans-serif;
     font-size: 13px;
     font-weight: 700;
-
     cursor: pointer;
-
     transition: 0.3s;
 }
 
@@ -131,19 +115,14 @@ body {
 .error-message {
     width: 305px;
     min-height: 36px;
-
     background: #ce292e;
     color: #fff;
-
     font-size: 18px;
     font-weight: 500;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     margin: 17px auto 0;
-
     border-radius: 2px;
 }
 
@@ -173,19 +152,15 @@ body {
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
-
     margin-top: auto;
 }
 
 .footerpart h2 {
     font-size: 42px;
     font-weight: 800;
-
     color: #e2e6e3;
-
     letter-spacing: 3px;
     margin-bottom: 15px;
-
     text-shadow: 0 0 15px #c77dff;
 }
 
@@ -196,7 +171,6 @@ body {
 
 .footerpart p {
     color: #dedbe0;
-
     font-size: 16px;
     letter-spacing: 1px;
 }
