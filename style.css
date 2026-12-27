@@ -1,0 +1,202 @@
+/* Common CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100%;
+    background-image: url("./images/pexels-nigar-garay-479666406-35473285.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+   
+}
+
+
+/* Main Part */
+
+.game-part {
+    width: 100%; 
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+
+/* Game Container */
+
+.container {
+    width: 440px;
+    height: 300px;
+    background-image: url("./images/pexels-shubhamdhage-40536403.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    border-radius: 20px;
+    border: 8px solid rgba(0, 255, 191, 0.589);
+    padding: 0 15px 25px;
+}
+
+
+/* Heading */
+
+.container h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 15px;
+    padding-top: 50px;
+}
+
+
+
+
+/* Input */
+
+.game-input {
+    width: 340px;
+    height: 52px;
+
+    max-width: 100%;
+
+    border: 2px solid #eeeeee;
+    border-radius: 50px;
+
+    padding: 0 20px;
+
+    outline: none;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    color: #111111;
+
+    margin-bottom: 14px;
+
+    transition: 0.3s;
+}
+
+.game-input::placeholder {
+    color: #3b3939;
+    font-weight: 600;
+}
+
+.game-input:focus {
+    border-color: #7541d5;
+}
+
+
+/* Button */
+
+.game-button {
+    width: 142px;
+    height: 32px;
+
+    background: #713fd0;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 50px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.game-button:hover {
+    background: #5425ae;
+    transform: translateY(-3px);
+}
+
+
+/* Error Message */
+
+.error-message {
+    width: 305px;
+    min-height: 36px;
+
+    background: #ce292e;
+    color: #fff;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 17px auto 0;
+
+    border-radius: 2px;
+}
+
+
+/* Result Section */
+
+.result-container h2 {
+    font-size: 20px;
+    margin: 20px 0;
+    color: #713fd0;
+}
+
+
+/* Hidden Section */
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* Footer Part */
+
+.footerpart {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+
+    margin-top: auto;
+}
+
+.footerpart h2 {
+    font-size: 42px;
+    font-weight: 800;
+
+    color: #e2e6e3;
+
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+
+    text-shadow: 0 0 15px #c77dff;
+}
+
+.footerpart h2 span {
+    color: #ffbe0b;
+    text-shadow: 0 0 15px #ffbe0b;
+}
+
+.footerpart p {
+    color: #dedbe0;
+
+    font-size: 16px;
+    letter-spacing: 1px;
+}

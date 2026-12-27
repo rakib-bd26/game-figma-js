@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Number Guessing Game</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Main Game Part Start -->
+
+    <div class="game-part">
+        <div class="container" id="playerOneName">
+            <h1>Wanna Play Game?</h1>
+
+            <input class="game-input" id="playerOneNameInput" type="text" placeholder="What's your name? (Player-1)">
+
+            <h2 id="playerOneNameError" class="error-message" hidden>
+                Name is Missing!
+            </h2>
+
+            <button id="playerOneNameBtn" class="game-button">
+                Start Game
+            </button>
+
+        </div>
+
+        <!-- Player One Name End -->
+
+
+        <!-- Player One Number Start -->
+        <div class="container" id="playerOneNum" hidden>
+            <h1 id="playerOneHeading">Hello Player 1</h1>
+
+            <input class="game-input" id="playerOneNumInput" type="number" placeholder="Enter your number">
+
+            <h2 id="playerOneNumError" class="error-message" hidden>
+                Number is Missing!
+            </h2>
+
+            <button id="playerOneNumBtn" class="game-button">
+                Submit Number
+            </button>
+
+        </div>
+
+        <!-- Player One Number End -->
+
+
+        <!-- Player Two Name Start -->
+        <div class="container" id="playerTwoName" hidden>
+
+            <h1>Welcome Player 2!</h1>
+
+            <input class="game-input" id="playerTwoNameInput" type="text" placeholder="What's your name? (Player-2)">
+
+            <h2 id="playerTwoNameError" class="error-message" hidden>
+                Name is Missing!
+            </h2>
+
+            <button id="playerTwoNameBtn" class="game-button">
+                Continue
+            </button>
+
+        </div>
+
+        <!-- Player Two Name End -->
+
+
+        <!-- Player Two Number Start -->
+
+        <div class="container" id="playerTwoNum" hidden>
+            <h1 id="playerTwoTitle">Player 2</h1>
+
+            <input class="game-input" id="playerTwoNumInput" type="number" placeholder="Guess the number">
+
+            <h2 id="playerTwoNumError" class="error-message" hidden>
+                Number is Missing!
+            </h2>
+
+            <button id="playerTwoNumBtn" class="game-button">
+                Guess Number
+            </button>
+
+        </div>
+
+        <!-- Player Two Number End -->
+
+
+        <!-- Game Result Start -->
+
+        <div class="container result-container" id="gameResult" hidden>
+
+            <h1 id="resultTitle">Game Result</h1>
+
+            <h2 id="resultMessage"></h2>
+
+            <button id="restartBtn" class="game-button">
+                Play Again
+            </button>
+
+        </div>
+
+        <!-- Game Result End -->
+
+    </div>
+
+    <!-- Main Game Part End -->
+
+
+    <!-- Footer Start -->
+
+    <footer class="footerpart">
+
+        <h2>HAPPY NEW YEAR <span>2027</span></h2>
+
+        <p>Wishing You Happiness, Success & New Beginnings</p>
+
+    </footer>
+
+    <!-- Footer End -->
+
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
